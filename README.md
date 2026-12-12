@@ -140,6 +140,20 @@ Never commit real credentials or secrets to GitHub.
 
 https://github.com/JyothirNandan/CareerTrack
 
+## Screenshots
+
+### Dashboard
+![CareerTrack Dashboard](screenshots/dashboard.png)
+
+### Applications
+![Applications List](screenshots/applications.png)
+
+### Add Application
+![Add Application Form](screenshots/add-application.png)
+
+### Status Filtering
+![Application Status Filtering](screenshots/status-filtering.png)
+
 ## Author
 
 Jyothir Nandan
